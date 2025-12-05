@@ -1,0 +1,93 @@
+---
+title: Team Collaboration
+description: Tools and strategies for effective team collaboration in project management
+---
+
+## Building Collaborative Teams
+
+Successful project management relies heavily on effective team collaboration. PM Documentation provides various tools to facilitate communication, task sharing, and knowledge exchange among team members. By fostering a collaborative environment, you can improve productivity and achieve better project outcomes.
+
+## Communication Tools
+
+<Columns cols={2}>
+  <Card title="Discussion Forums" icon="message-square" href="#">
+    Create topic-specific forums for ongoing discussions.
+  </Card>
+  <Card title="Real-time Chat" icon="message-circle" href="#">
+    Use instant messaging for quick questions and updates.
+  </Card>
+</Columns>
+
+<Steps>
+  <Step title="Set Communication Guidelines" icon="book-open">
+    Establish clear rules for when and how to communicate.
+  </Step>
+  <Step title="Create Shared Spaces" icon="folder">
+    Set up project-specific areas for document sharing.
+  </Step>
+  <Step title="Assign Roles" icon="user-check">
+    Clearly define responsibilities and communication channels.
+  </Step>
+  <Step title="Schedule Regular Check-ins" icon="calendar">
+    Plan recurring meetings for status updates and alignment.
+  </Step>
+</Steps>
+
+## Task Management
+
+<Tabs>
+  <Tab title="Task Creation" icon="plus-circle">
+    Create detailed tasks with descriptions, assignees, and due dates.
+  </Tab>
+  <Tab title="Progress Tracking" icon="bar-chart-2">
+    Monitor task completion and identify bottlenecks.
+  </Tab>
+  <Tab title="Dependency Management" icon="link">
+    Set up task dependencies to ensure proper sequencing.
+  </Tab>
+</Tabs>
+
+<Callout kind="success">Regular collaboration improves team morale and project success rates.</Callout>
+
+<ExpandableGroup>
+  <Expandable title="How to handle conflicting priorities?" default-open="false">
+    When team members have conflicting priorities, prioritize based on project goals and deadlines. Use PM Documentation's priority settings to clearly communicate importance.
+  </Expandable>
+  <Expandable title="Best practices for remote teams" default-open="false">
+    For remote teams, leverage video conferencing tools integrated with PM Documentation and establish regular virtual check-ins to maintain team cohesion.
+  </Expandable>
+</ExpandableGroup>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Example task assignment API call
+  const assignTask = async (taskId, userId) => {
+    const response = await fetch(`/api/tasks/${taskId}/assign`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ assignee: userId })
+    });
+    return response.json();
+  };
+  ```
+  ```python
+  # Example task assignment API call
+  import requests
+  
+  def assign_task(task_id, user_id):
+    url = f"/api/tasks/{task_id}/assign"
+    data = {"assignee": user_id}
+    response = requests.post(url, json=data)
+    return response.json()
+  ```
+</CodeGroup>
+
+## Knowledge Sharing
+
+Encourage knowledge sharing through shared documentation, wikis, and lesson-learned repositories. PM Documentation's search functionality makes it easy to find and reuse information across projects.
+
+<Update label="Collaboration Insight" description="Key Insight" tags={["insight"]}
+## Collaboration Insights
+
+Studies show that collaborative teams are 20-30% more productive than siloed teams. Use PM Documentation to break down barriers and foster cross-functional cooperation.
+</Update>

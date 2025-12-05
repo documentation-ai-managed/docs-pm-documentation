@@ -1,0 +1,90 @@
+---
+title: Reporting
+description: Creating and using reports to track project performance and insights
+---
+
+## Importance of Project Reporting
+
+Effective reporting is essential for project success, providing stakeholders with clear visibility into progress, issues, and outcomes. PM Documentation offers comprehensive reporting capabilities that help you communicate project status and make data-driven decisions.
+
+## Types of Reports
+
+<Columns cols={2}>
+  <Card title="Progress Reports" icon="bar-chart" href="#">
+    Track task completion, milestones, and overall project advancement.
+  </Card>
+  <Card title="Financial Reports" icon="dollar-sign" href="#">
+    Monitor budget utilization and cost variances.
+  </Card>
+</Columns>
+
+<Steps>
+  <Step title="Define Report Requirements" icon="target">
+    Identify what information stakeholders need and how often.
+  </Step>
+  <Step title="Set Up Data Sources" icon="database">
+    Configure PM Documentation to collect relevant project data.
+  </Step>
+  <Step title="Create Report Templates" icon="file-plus">
+    Design reusable report formats with key metrics and visualizations.
+  </Step>
+  <Step title="Schedule Automated Reports" icon="clock">
+    Set up regular report generation and distribution.
+  </Step>
+</Steps>
+
+## Report Customization
+
+<Tabs>
+  <Tab title="Standard Reports" icon="file-text">
+    Use pre-built templates for common reporting needs.
+  </Tab>
+  <Tab title="Custom Dashboards" icon="grid">
+    Build personalized views with drag-and-drop widgets.
+  </Tab>
+  <Tab title="Advanced Analytics" icon="trending-up">
+    Create complex reports with filtering and data aggregation.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">Tailor reports to different stakeholder audiences for maximum impact.</Callout>
+
+<ExpandableGroup>
+  <Expandable title="How often should reports be generated?" default-open="false">
+    Report frequency depends on project complexity and stakeholder needs. Simple projects may need weekly reports, while complex initiatives might require daily status updates.
+  </Expandable>
+  <Expandable title="What metrics should be included?" default-open="false">
+    Include metrics that directly relate to project objectives, such as schedule variance, budget utilization, quality indicators, and risk status.
+  </Expandable>
+</ExpandableGroup>
+
+<CodeGroup tabs="JSON,CSV Export">
+  ```json
+  {
+    "report": {
+      "name": "Monthly Progress Report",
+      "metrics": [
+        {"name": "Tasks Completed", "value": 85, "target": 90},
+        {"name": "Budget Used", "value": 65000, "target": 70000}
+      ],
+      "charts": ["progress-bar", "pie-chart"]
+    }
+  }
+  ```
+  ```bash
+  # Export report data to CSV
+  curl -X GET "/api/reports/123/export?format=csv" \
+    -H "Authorization: Bearer YOUR_TOKEN" \
+    --output report.csv
+  ```
+</CodeGroup>
+
+## Best Practices for Reporting
+
+Focus on actionable insights rather than raw data. Use visualizations to make complex information more digestible, and ensure reports are distributed to the right people at the right time.
+
+<Update label="Reporting Insight" description="Key Insight" tags={["insight"]}
+## Reporting Insights
+
+Effective reporting not only keeps stakeholders informed but also helps identify trends and areas for improvement. Use PM Documentation's reporting tools to transform project data into strategic intelligence.
+</Update>
